@@ -251,19 +251,25 @@ section[data-page="22"] .rd-call .rd-jp{font-size:1.1cqw}
  const stage=document.getElementById('pqc3-stage'),band=document.getElementById('pqc3-band'),track=document.getElementById('pqc3-track'),live=document.getElementById('pqc3-live');
 
  const japanese=[["本日は、耐量子暗号（PQC）について、5つのセクションに分けてご説明します。まずはPQCの基本を、身近な例を使ってご紹介します。","次に、日本と世界の市場動向を確認し、PQCが生み出す新たなビジネス機会についてお話しします。","第3に、すでに業界で提供されているソリューションやサービスを紹介します。","第4に、GenesisのPQC戦略と、私たちが取り組む技術革新についてご説明します。","最後に、戦略的な連携とパートナーシップを通じて、どのような協力ができるかをご提案します。"],["まず、普段インターネットを使うとき、私たちのブラウザと企業のサーバーはどのように安全に通信しているのでしょうか。","通信を始める前に、双方が共通の秘密を確立します。現在のTLSではECDHEなどが使われ、従来はRSAによる鍵交換も使われていました。","確立した秘密から通信鍵を作り、AES-256などの共通鍵暗号でデータを暗号化して送受信します。","この仕組みは、インターネットバンキング、企業データのやり取り、クラウドやAIサービスなどで広く使われています。","つまり、私たちのデジタル社会は、暗号技術によって支えられているのです。"],["では、このような安全な通信を、第三者が外部から観測していた場合を考えてみましょう。","鍵共有の際にやり取りされる公開情報は、通信経路上で記録される可能性があります。","その後に送られる暗号化されたデータも、第三者が記録することは可能です。","攻撃者は鍵共有の記録と暗号文をまとめて収集し、将来のために保存しておくことができます。","今すぐ解読できなくても、将来の技術で解読することを狙う攻撃です。これをハーベスト・ナウ、デクリプト・レイターと呼びます。"],["現在収集された暗号化データが、数年後も攻撃者の手元に残っている状況を想像してください。","将来、十分な性能を持つ誤り耐性量子コンピュータが実現すれば、ショアのアルゴリズムを使った攻撃が可能になります。","RSAや楕円曲線暗号の安全性が脅かされ、保存された通信の秘密が復元される可能性があります。","問題は情報漏えいだけではありません。電子署名の偽造や、他人になりすます攻撃にもつながる可能性があります。","そのような量子コンピュータがいつ実現するかは不明ですが、今日の機密情報が将来漏えいするリスクに備える必要があります。"],["そこで登場するのが、耐量子暗号、つまりPQCです。ブラウザとサーバーの通信を例に考えましょう。","従来のX25519と耐量子方式のML-KEM-768を組み合わせることで、ハイブリッド方式で共通の秘密を確立できます。","データの暗号化には引き続きAES-256などを使用します。通信の最初の鍵確立を強化することが重要です。","ML-KEMは鍵確立のための標準です。一方、ML-DSAやSLH-DSAは電子署名のための標準であり、署名の移行も別途必要です。","PQCを利用するために量子コンピュータは必要ありません。現在の一般的なコンピュータやサーバーで動作します。"],["まず、保存データとは、コンピュータやストレージに保管されているファイルなどのことです。AES-256で暗号化できます。","AES-256は現時点で耐量子性が期待されています。ただし、適切な実装と安全な鍵管理が前提となります。","一方、通信データでは、暗号化に使う秘密をどのように共有するかが重要です。従来のRSAやECDHEには将来の量子リスクがあります。","暗号化そのものが強くても、鍵が安全に守られているとは限りません。暗号方式と鍵の管理を両方確認する必要があります。"],["次に、企業のITインフラを考えましょう。ここでは東京と大阪にサーバーがあり、外部の利用者がアクセスしています。","まず、利用者から東京のサーバーへのHTTPS通信があります。これは外部通信です。","しかし、東京と大阪のサーバー間にもTLSやVPNを使った内部通信があります。ここも評価の対象になります。","さらに、アプリケーションとデータベースの間の通信や、保存データの暗号化も確認する必要があります。","PQCはウェブサイトだけの問題ではありません。企業全体の通信経路と暗号資産を把握することが大切です。"],["なぜ今から準備する必要があるのでしょうか。まず、暗号化されたデータは今日から収集される可能性があります。","データによっては、5年後や10年後も機密性を保つ必要があります。この期間は説明のための一例です。","その間に十分な量子計算能力が実現すれば、過去に記録されたデータが解読される可能性があります。","金融記録、個人情報や医療記録、国家安全保障、研究開発や知的財産、企業の機密戦略などは長期的な保護が求められます。","量子コンピュータによる脅威は将来のものですが、データ収集は今日も起こり得ます。だからこそ早めの準備が必要です。"],["ここからは、もっと身近な例で説明します。皆さんが普段使っているノートパソコンを想像してください。","パソコンの中には、写真や文書など、自分だけがアクセスしたい大切なデータが保存されています。","これらのデータをAES-256で正しく暗号化しておけば、鍵を知らない第三者は簡単には内容を読めません。","この例では秘密鍵は自分の手元にあり、インターネットを通じて他の人と共有する必要はありません。","将来の量子コンピュータについても、現在知られている範囲ではAES-256を実用的に解読する方法は確認されていません。","つまり、強力な暗号を使うと同時に、その鍵と端末を安全に守ることが重要です。"],["では、同じノートパソコンでウェブサイトを公開したとしましょう。今度は外部と通信する必要があります。","外部の利用者がウェブサイトを訪問し、サーバーから情報を取得したいと考えています。","最初に、利用者のブラウザがウェブサイトに接続します。ここから安全な通信の準備が始まります。","TLSのハンドシェイクで、例えばECDHEを使って双方が共通の秘密を確立し、通信に使う鍵を導出します。","その鍵を使い、AES-256などで暗号化されたデータをやり取りします。","外部と安全に通信するためには、データの暗号化だけでなく、最初の鍵確立も安全である必要があります。"],["ここでは、従来のTLSで鍵を確立し、AES-256でデータを暗号化している通信を考えます。","第三者は、現在のハンドシェイクの公開情報と暗号化された通信データを両方記録する可能性があります。","将来、十分な能力を持つ量子コンピュータが従来の鍵確立方式を破れば、通信の秘密が復元される可能性があります。","その秘密から通信鍵が再現されると、記録されていた暗号文を読み取られるおそれがあります。","問題はAES-256自体の強さではなく、そのセッション鍵をどのように確立したかにある場合があるのです。"],["ここで疑問が生まれます。従来の方式で共有鍵Aを確立し、AESでデータを暗号化しているとしましょう。","では、鍵AもAESで暗号化すればよいのでしょうか。そのためには別の共通鍵Bが必要になります。","さらに鍵Bを鍵Cで保護しようとしても、最初に双方がどうやってその鍵を共有するかという問題が残ります。","事前に安全な共通鍵がない場合は、最初の秘密を量子攻撃に耐える方法で確立する必要があります。これがPQCの重要な役割です。"],["そこで、最初の鍵確立をX25519とML-KEM-768のハイブリッド方式などに更新することを考えます。","外部のHTTPS通信では、耐量子方式を組み込んだTLSで鍵を確立し、データ自体は引き続きAESなどで暗号化します。","しかし、東京と大阪のサーバー間のTLSやVPNについても、利用している暗号方式を調べる必要があります。","バックアップ先への通信や、バックアップの鍵管理についても忘れてはいけません。","企業内の暗号資産を発見し、リスクを評価し、優先順位を決めて移行し、それぞれの経路を検証する必要があります。","ウェブサイト一つを保護しただけでは、企業全体が安全になるわけではありません。認証、電子署名、端末、鍵管理も含めて考えることが重要です。"]];
- // Constant-speed compositor animation; no per-frame layout reads or DOM changes.
- const CAPTION_SPEED=108; // CSS pixels per second at a 20px Japanese font
+
+ // Latest cue wins. Only the current step and, optionally, the already-read
+ // tail of the preceding step can exist in the ticker; never queue old cues.
+ const CAPTION_SPEED=120; // CSS pixels/sec at 20px font (11% faster than v2)
  let captionPage=-1,captionStep=-1,captionAnimation=null,offset=0,lift=0,drag=null,captionTarget=0;
  const transform=x=>'translate3d('+(-x)+'px,0,0)';
  function freezeCaption(){
   if(captionAnimation){
-   const timing=captionAnimation.effect.getComputedTiming();
-   const t=timing.progress;
-   if(t!==null)offset=captionAnimation.pqcFrom+(captionAnimation.pqcTo-captionAnimation.pqcFrom)*t;
-   track.style.transform=transform(offset);captionAnimation.cancel();captionAnimation=null;
+   const anim=captionAnimation;
+   const t=anim.effect.getComputedTiming().progress;
+   if(t!==null)offset=anim.pqcFrom+(anim.pqcTo-anim.pqcFrom)*t;
+   captionAnimation=null;anim.onfinish=null;anim.cancel();
+   track.style.transform=transform(offset);
   }
  }
- function clearCaption(){freezeCaption();track.replaceChildren();track.style.paddingLeft='0px';offset=0;captionTarget=0;track.style.transform=transform(0);live.textContent='';}
+ function clearCaption(){
+  freezeCaption();track.replaceChildren();track.style.paddingLeft='0px';
+  offset=0;captionTarget=0;track.style.transform=transform(0);live.textContent='';
+ }
  function limitLift(){lift=Math.max(-slide.getBoundingClientRect().height,Math.min(0,lift));stage.style.setProperty('--caption-lift',lift+'px');}
  function moveCaption(target){
   freezeCaption();captionTarget=Math.max(offset,target);
@@ -276,20 +282,41 @@ section[data-page="22"] .rd-call .rd-jp{font-size:1.1cqw}
   anim.pqcFrom=offset;anim.pqcTo=captionTarget;captionAnimation=anim;
   anim.onfinish=()=>{if(captionAnimation!==anim)return;offset=anim.pqcTo;track.style.transform=transform(offset);captionAnimation=null;anim.cancel();};
  }
+ function appendCaptionText(words,kind){
+  const item=document.createElement('span');item.className='pqc3-sentence '+kind;item.textContent=words;track.append(item);return item;
+ }
+ function appendCaptionSeparator(){
+  const sep=document.createElement('i');sep.className='pqc3-separator';sep.setAttribute('aria-hidden','true');track.append(sep);
+ }
  function syncCaption(p,n){
   const visible=p>=0&&p<japanese.length;
   stage.classList.toggle('caption-active',visible);band.hidden=!visible;
   if(!visible||n===0){clearCaption();captionPage=-1;captionStep=-1;return;}
   if(p===captionPage&&n===captionStep)return;
-  const forward=(p===captionPage&&n===captionStep+1)||(p===captionPage+1&&n===1&&captionStep===japanese[captionPage]?.length);
-  if(!forward)clearCaption();
-  captionPage=p;captionStep=n;limitLift();
-  const words=japanese[p][n-1];if(!words)return;
-  freezeCaption();
-  if(!track.childElementCount){track.style.paddingLeft=Math.round(Math.min(band.clientWidth*.13,120))+'px';}
-  else{const sep=document.createElement('i');sep.className='pqc3-separator';sep.setAttribute('aria-hidden','true');track.append(sep);}
-  const item=document.createElement('span');item.className='pqc3-sentence';item.textContent=words;track.append(item);live.textContent=words;
-  const left=item.offsetLeft,right=left+item.offsetWidth,W=band.clientWidth,pad=12;
+  const words=japanese[p]?.[n-1];if(!words){clearCaption();captionPage=-1;captionStep=-1;return;}
+  const samePage=p===captionPage;
+  const consecutive=samePage&&n===captionStep+1;
+  const finished=!captionAnimation||captionAnimation.effect.getComputedTiming().progress===1;
+  const oldWords=consecutive&&finished?japanese[p][captionStep-1]:'';
+  // An unfinished cue is discarded immediately on every click.
+  // A new page always resets the entire track, even if the previous cue finished.
+  clearCaption();captionPage=p;captionStep=n;limitLift();
+  const W=band.clientWidth,pad=12;
+  track.style.paddingLeft=pad+'px';
+  if(oldWords){
+   // Keep at most a few already-read characters for a short visual handoff.
+   const chars=Math.max(0,Math.min(5,Math.floor(W*.10/(parseFloat(getComputedStyle(band).fontSize)||20))));
+   if(chars>0)appendCaptionText(Array.from(oldWords).slice(-chars).join(''),'pqc3-tail');
+  }
+  if(samePage)appendCaptionSeparator();
+  const item=appendCaptionText(words,'pqc3-current');
+  live.textContent=words;
+  // Current cue starts visibly inside the viewport on this same click.
+  // No waiting behind a previous sentence, no hidden queued content.
+  const left=item.offsetLeft,right=left+item.offsetWidth;
+  if(reduced.matches){
+   offset=Math.max(0,left-pad);track.style.transform=transform(offset);return;
+  }
   moveCaption(Math.max(left-pad,right-W+pad));
  }
  band.addEventListener('pointerdown',e=>{if(e.button!==0)return;drag={id:e.pointerId,y:e.clientY,start:lift};band.setPointerCapture(e.pointerId);e.preventDefault();});
