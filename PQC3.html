@@ -123,6 +123,14 @@
 #pqc3-track span{position:absolute;top:0;white-space:nowrap}
 #pqc3-live{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 @media print{#pqc3-band{display:none!important}#pqc3-stage.caption-active>.slide{width:100vw}}
+
+#pqc3-stage{--pqc3-slide-width:min(100vw,calc((100vh - var(--caption-height))*16/9))}
+#pqc3-stage.caption-active>.slide,#pqc3-band{width:var(--pqc3-slide-width)}
+#pqc3-track{display:flex;align-items:center;width:max-content;height:100%;inset:0 auto auto 0;transform:translate3d(0,0,0);backface-visibility:hidden;contain:layout style;will-change:transform}
+#pqc3-track .pqc3-sentence{position:static;display:block;flex:none;white-space:nowrap}
+#pqc3-track .pqc3-separator{position:static;display:block;flex:none;width:3px;height:20px;margin:0 9px;background:#ff4545;box-shadow:0 0 5px #ff3131,0 0 10px #ff3131;border-radius:1px;animation:pqc3-red-glow 1s ease-in-out infinite alternate}
+@keyframes pqc3-red-glow{from{opacity:.72}to{opacity:1}}
+@media(prefers-reduced-motion:reduce){#pqc3-track .pqc3-separator{animation:none}}
 </style></head><body>
 <!-- Source: approved combined PDF, page 1. Master graphics rebuilt as vector SVG from the approved PDF; gold mark traced from original. Text and icons are editable HTML/SVG. -->
 <div id="pqc3-stage"><main class="slide" id="slide-01"><svg class="master-art" viewBox="0 0 960 540" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs><linearGradient id="head" x2="0" y2="1"><stop stop-color="#f3f4f5"/><stop offset="1" stop-color="#fff"/></linearGradient><linearGradient id="gold" x2="1" y2="1"><stop stop-color="#eac66b"/><stop offset=".55" stop-color="#b58a33"/><stop offset="1" stop-color="#dbb54c"/></linearGradient><linearGradient id="shield" x2="0" y2="1"><stop stop-color="#eff9ff"/><stop offset="1" stop-color="#fff" stop-opacity=".6"/></linearGradient><linearGradient id="fade" x2="1" y2="0"><stop stop-color="#abd6ef" stop-opacity=".5"/><stop offset="1" stop-color="#abd6ef" stop-opacity=".13"/></linearGradient></defs><rect width="960" height="540" fill="#fff"/><rect width="960" height="76" fill="url(#head)"/><g fill="none" stroke="#dce3e7" stroke-width=".8"><path d="M23 10h26l12 12h26l16 16"/><circle cx="23" cy="10" r="1.2" fill="#dce3e7"/><circle cx="103" cy="38" r="1.2" fill="#dce3e7"/><path d="M122 22h26l12 12h26l16 16"/><circle cx="122" cy="22" r="1.2" fill="#dce3e7"/><circle cx="202" cy="50" r="1.2" fill="#dce3e7"/><path d="M221 34h26l12 12h26l16 16"/><circle cx="221" cy="34" r="1.2" fill="#dce3e7"/><circle cx="301" cy="62" r="1.2" fill="#dce3e7"/><path d="M320 10h26l12 12h26l16 16"/><circle cx="320" cy="10" r="1.2" fill="#dce3e7"/><circle cx="400" cy="38" r="1.2" fill="#dce3e7"/><path d="M419 22h26l12 12h26l16 16"/><circle cx="419" cy="22" r="1.2" fill="#dce3e7"/><circle cx="499" cy="50" r="1.2" fill="#dce3e7"/><path d="M518 34h26l12 12h26l16 16"/><circle cx="518" cy="34" r="1.2" fill="#dce3e7"/><circle cx="598" cy="62" r="1.2" fill="#dce3e7"/><path d="M617 10h26l12 12h26l16 16"/><circle cx="617" cy="10" r="1.2" fill="#dce3e7"/><circle cx="697" cy="38" r="1.2" fill="#dce3e7"/><path d="M716 22h26l12 12h26l16 16"/><circle cx="716" cy="22" r="1.2" fill="#dce3e7"/><circle cx="796" cy="50" r="1.2" fill="#dce3e7"/><path d="M815 34h26l12 12h26l16 16"/><circle cx="815" cy="34" r="1.2" fill="#dce3e7"/><circle cx="895" cy="62" r="1.2" fill="#dce3e7"/><path d="M914 10h26l12 12h26l16 16"/><circle cx="914" cy="10" r="1.2" fill="#dce3e7"/><circle cx="994" cy="38" r="1.2" fill="#dce3e7"/></g><path d="M17 75H943" stroke="#77c4e6" stroke-width="1.3"/><g transform="translate(683 10) scale(.573)"><path d="M116 51L117 52L115 54L114 54L113 53L115 51ZM82 47L84 46L85 48L83 49ZM97 46L98 45L99 46L98 47ZM73 44L74 43L75 44L74 45ZM117 36L115 37ZM17 62L18 63L18 65L20 66L26 66L27 65L29 65L31 64L34 61L35 61L37 59L37 58L36 58L30 63L28 64L26 64L25 65L20 65L18 63L19 60L24 55L25 55L27 53L29 52L31 52L34 50L36 50L39 48L44 47L45 48L39 55L40 55L45 50L47 46L50 46L51 45L56 45L57 47L60 49L62 49L68 46L69 47L68 50L69 50L73 47L74 47L77 44L78 44L79 45L79 47L77 49L74 50L74 51L84 51L86 49L89 49L95 46L97 46L98 47L96 49L92 51L92 54L96 54L102 47L104 47L105 46L107 47L107 49L110 49L111 48L113 48L114 47L116 47L118 46L119 47L112 53L113 55L116 54L118 52L118 51L121 48L123 47L128 47L129 46L137 46L138 47L142 47L139 45L128 45L127 46L124 46L123 47L121 47L120 46L120 44L124 40L124 39L123 39L118 45L112 48L110 48L109 49L108 48L108 46L112 42L112 41L111 41L107 45L105 45L101 47L100 46L100 43L103 40L104 40L104 39L103 39L97 45L95 45L94 46L92 46L88 48L87 48L86 46L88 44L91 44L93 43L93 41L90 41L84 44L82 46L81 46L80 45L80 43L77 43L75 44L74 43L75 40L74 40L74 41L70 45L68 45L67 46L65 46L64 47L62 47L60 48L58 46L60 44L64 44L66 42L65 41L62 41L58 44L52 44L50 45L49 43L51 41L51 40L54 36L53 34L45 40L42 41L40 43L36 45L34 45L30 47L23 47L22 46L22 43L23 42L23 40L26 37L26 36L37 26L43 23L45 21L47 21L50 19L53 19L54 18L56 18L59 21L58 22L58 25L59 25L59 19L56 17L54 17L53 18L50 18L38 24L35 27L34 27L31 30L30 30L23 38L21 42L21 47L24 49L31 48L34 46L36 46L40 44L42 42L45 41L50 37L51 39L48 43L48 44L46 46L39 47L36 49L31 50L23 54L18 59Z" fill="url(#gold)" fill-rule="evenodd"/><path d="M12 66Q77 37 147 65Q80 48 12 66Z" fill="#202020"/></g><path d="M780 25V50" stroke="#76c8e9" stroke-width="1.2"/><g font-family="Arial,sans-serif" fill="#34516e"><text x="793" y="35" font-size="13" font-weight="600">Genesis</text><text x="793" y="49" font-size="12">Cyber Security Division</text></g><g fill="none" stroke="#75c9f2" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" opacity=".85"><path d="M615 475h55l23-20h39l26-26h49M702 487l17-16h68l26-26h30M757 459h14l19-19h31M810 483h41M947 189v102l-30 30v21M931 230v51l-31 30v30M960 312l-44 43M960 373l-43 43M960 397l-78 78"/><g fill="#75c9f2" stroke="none"><circle cx="615" cy="475" r="3.4"/><circle cx="693" cy="455" r="2.7"/><circle cx="758" cy="429" r="3.2"/><circle cx="702" cy="487" r="3.2"/><circle cx="810" cy="483" r="3.1"/><circle cx="947" cy="189" r="3.4"/><circle cx="931" cy="230" r="3.5"/></g></g><g stroke="url(#fade)" fill="none" stroke-width="1.2"><path d="M755 429C727 355 805 261 911 270C928 273 941 281 949 292M755 388C787 345 832 311 903 311M755 388Q795 440 855 431M805 304Q788 350 791 413M872 270Q846 291 846 322M791 413Q774 384 797 354Q823 323 872 310M805 304Q837 303 846 322"/></g><g fill="#b9ddf0" opacity=".8"><circle cx="755" cy="388" r="4"/><circle cx="791" cy="413" r="3.8"/><circle cx="797" cy="354" r="4"/><circle cx="805" cy="304" r="4"/><circle cx="846" cy="322" r="4"/><circle cx="872" cy="270" r="4"/></g><g stroke="#9bcce8" stroke-width="2" fill="url(#shield)" stroke-linejoin="round"><path d="M864 345Q842 367 810 369Q812 436 864 474Q916 438 917 369Q884 367 864 345Z"/><path d="M850 402v-10a14 14 0 0 1 28 0v10h-4v-10a10 10 0 0 0-20 0v10Z"/><rect x="843" y="402" width="42" height="32" rx="4"/><path d="M864 410a4 4 0 0 1 2 7v6h-4v-6a4 4 0 0 1 2-7Z" fill="#c5e1f1" stroke="none"/></g></svg><header class="header"><h1>Presentation Overview</h1><p class="jp" lang="ja">プレゼンテーション概要</p></header><ol class="agenda">
@@ -241,45 +249,48 @@ section[data-page="22"] .rd-call .rd-jp{font-size:1.1cqw}
  const reduced=window.matchMedia('(prefers-reduced-motion: reduce)');
 
  const stage=document.getElementById('pqc3-stage'),band=document.getElementById('pqc3-band'),track=document.getElementById('pqc3-track'),live=document.getElementById('pqc3-live');
- const japanese=[
-  '本日は、耐量子暗号（PQC）について、5つのセクションに分けてご説明します。まず、PQCの基本から見ていきましょう。',
-  '次に、日本と世界の市場動向を見ながら、PQCが生み出す新たなビジネス機会についてご説明します。',
-  '第3に、現在提供されているPQC関連のソリューションやサービスを紹介します。',
-  '第4に、Genesis独自のPQC戦略と、私たちが取り組む技術革新についてご説明します。',
-  '最後に、戦略的な連携とパートナーシップを通じて、どのような協力が可能かをご提案します。'
- ];
- let captionStep=-1, captionFrame=0, offset=0, lastEnd=0, lift=0, drag=null;
- function clearCaption(){cancelAnimationFrame(captionFrame);captionFrame=0;track.replaceChildren();track.style.transform='translateX(0px)';offset=0;lastEnd=0;live.textContent='';}
- function positionTrack(x){offset=x;track.style.transform='translateX('+(-x)+'px)';}
- function limitLift(){lift=Math.max(-slide.getBoundingClientRect().height,Math.min(0,lift));stage.style.setProperty('--caption-lift',lift+'px');}
- function syncCaption(p,n){
-  const visible=p===0;
-  stage.classList.toggle('caption-active',visible);
-  band.hidden=!visible;
-  if(!visible||n===0){if(captionStep!==-1){clearCaption();captionStep=-1;}return;}
-  if(captionStep===n)return;
-  if(captionStep<0||n<captionStep){clearCaption();}
-  captionStep=n;
-  limitLift();
-  cancelAnimationFrame(captionFrame);
-  const W=band.clientWidth,pad=14,gap=64;
-  const item=document.createElement('span');item.textContent=japanese[n-1]||'';track.append(item);
-  const width=item.getBoundingClientRect().width;
-  const x=Math.max(lastEnd+gap,offset+W);
-  item.style.left=x+'px';item.dataset.end=String(x+width);lastEnd=x+width;
-  live.textContent=item.textContent;
-  const target=x-pad+Math.max(0,width-(W-2*pad));
-  const from=offset,distance=Math.max(0,target-from);
-  const duration=Math.max(2200,Math.min(12000,distance/Math.max(100,W/5)*1000));
-  if(reduced.matches){positionTrack(target);return;}
-  const start=performance.now();
-  function tick(now){
-   const t=Math.min(1,(now-start)/duration);
-   positionTrack(from+(target-from)*t);
-   for(const el of [...track.children])if(el!==item&&Number(el.dataset.end)<offset-20)el.remove();
-   if(t<1)captionFrame=requestAnimationFrame(tick);else{captionFrame=0;positionTrack(target);}
+
+ const japanese=[["本日は、耐量子暗号（PQC）について、5つのセクションに分けてご説明します。まずはPQCの基本を、身近な例を使ってご紹介します。","次に、日本と世界の市場動向を確認し、PQCが生み出す新たなビジネス機会についてお話しします。","第3に、すでに業界で提供されているソリューションやサービスを紹介します。","第4に、GenesisのPQC戦略と、私たちが取り組む技術革新についてご説明します。","最後に、戦略的な連携とパートナーシップを通じて、どのような協力ができるかをご提案します。"],["まず、普段インターネットを使うとき、私たちのブラウザと企業のサーバーはどのように安全に通信しているのでしょうか。","通信を始める前に、双方が共通の秘密を確立します。現在のTLSではECDHEなどが使われ、従来はRSAによる鍵交換も使われていました。","確立した秘密から通信鍵を作り、AES-256などの共通鍵暗号でデータを暗号化して送受信します。","この仕組みは、インターネットバンキング、企業データのやり取り、クラウドやAIサービスなどで広く使われています。","つまり、私たちのデジタル社会は、暗号技術によって支えられているのです。"],["では、このような安全な通信を、第三者が外部から観測していた場合を考えてみましょう。","鍵共有の際にやり取りされる公開情報は、通信経路上で記録される可能性があります。","その後に送られる暗号化されたデータも、第三者が記録することは可能です。","攻撃者は鍵共有の記録と暗号文をまとめて収集し、将来のために保存しておくことができます。","今すぐ解読できなくても、将来の技術で解読することを狙う攻撃です。これをハーベスト・ナウ、デクリプト・レイターと呼びます。"],["現在収集された暗号化データが、数年後も攻撃者の手元に残っている状況を想像してください。","将来、十分な性能を持つ誤り耐性量子コンピュータが実現すれば、ショアのアルゴリズムを使った攻撃が可能になります。","RSAや楕円曲線暗号の安全性が脅かされ、保存された通信の秘密が復元される可能性があります。","問題は情報漏えいだけではありません。電子署名の偽造や、他人になりすます攻撃にもつながる可能性があります。","そのような量子コンピュータがいつ実現するかは不明ですが、今日の機密情報が将来漏えいするリスクに備える必要があります。"],["そこで登場するのが、耐量子暗号、つまりPQCです。ブラウザとサーバーの通信を例に考えましょう。","従来のX25519と耐量子方式のML-KEM-768を組み合わせることで、ハイブリッド方式で共通の秘密を確立できます。","データの暗号化には引き続きAES-256などを使用します。通信の最初の鍵確立を強化することが重要です。","ML-KEMは鍵確立のための標準です。一方、ML-DSAやSLH-DSAは電子署名のための標準であり、署名の移行も別途必要です。","PQCを利用するために量子コンピュータは必要ありません。現在の一般的なコンピュータやサーバーで動作します。"],["まず、保存データとは、コンピュータやストレージに保管されているファイルなどのことです。AES-256で暗号化できます。","AES-256は現時点で耐量子性が期待されています。ただし、適切な実装と安全な鍵管理が前提となります。","一方、通信データでは、暗号化に使う秘密をどのように共有するかが重要です。従来のRSAやECDHEには将来の量子リスクがあります。","暗号化そのものが強くても、鍵が安全に守られているとは限りません。暗号方式と鍵の管理を両方確認する必要があります。"],["次に、企業のITインフラを考えましょう。ここでは東京と大阪にサーバーがあり、外部の利用者がアクセスしています。","まず、利用者から東京のサーバーへのHTTPS通信があります。これは外部通信です。","しかし、東京と大阪のサーバー間にもTLSやVPNを使った内部通信があります。ここも評価の対象になります。","さらに、アプリケーションとデータベースの間の通信や、保存データの暗号化も確認する必要があります。","PQCはウェブサイトだけの問題ではありません。企業全体の通信経路と暗号資産を把握することが大切です。"],["なぜ今から準備する必要があるのでしょうか。まず、暗号化されたデータは今日から収集される可能性があります。","データによっては、5年後や10年後も機密性を保つ必要があります。この期間は説明のための一例です。","その間に十分な量子計算能力が実現すれば、過去に記録されたデータが解読される可能性があります。","金融記録、個人情報や医療記録、国家安全保障、研究開発や知的財産、企業の機密戦略などは長期的な保護が求められます。","量子コンピュータによる脅威は将来のものですが、データ収集は今日も起こり得ます。だからこそ早めの準備が必要です。"],["ここからは、もっと身近な例で説明します。皆さんが普段使っているノートパソコンを想像してください。","パソコンの中には、写真や文書など、自分だけがアクセスしたい大切なデータが保存されています。","これらのデータをAES-256で正しく暗号化しておけば、鍵を知らない第三者は簡単には内容を読めません。","この例では秘密鍵は自分の手元にあり、インターネットを通じて他の人と共有する必要はありません。","将来の量子コンピュータについても、現在知られている範囲ではAES-256を実用的に解読する方法は確認されていません。","つまり、強力な暗号を使うと同時に、その鍵と端末を安全に守ることが重要です。"],["では、同じノートパソコンでウェブサイトを公開したとしましょう。今度は外部と通信する必要があります。","外部の利用者がウェブサイトを訪問し、サーバーから情報を取得したいと考えています。","最初に、利用者のブラウザがウェブサイトに接続します。ここから安全な通信の準備が始まります。","TLSのハンドシェイクで、例えばECDHEを使って双方が共通の秘密を確立し、通信に使う鍵を導出します。","その鍵を使い、AES-256などで暗号化されたデータをやり取りします。","外部と安全に通信するためには、データの暗号化だけでなく、最初の鍵確立も安全である必要があります。"],["ここでは、従来のTLSで鍵を確立し、AES-256でデータを暗号化している通信を考えます。","第三者は、現在のハンドシェイクの公開情報と暗号化された通信データを両方記録する可能性があります。","将来、十分な能力を持つ量子コンピュータが従来の鍵確立方式を破れば、通信の秘密が復元される可能性があります。","その秘密から通信鍵が再現されると、記録されていた暗号文を読み取られるおそれがあります。","問題はAES-256自体の強さではなく、そのセッション鍵をどのように確立したかにある場合があるのです。"],["ここで疑問が生まれます。従来の方式で共有鍵Aを確立し、AESでデータを暗号化しているとしましょう。","では、鍵AもAESで暗号化すればよいのでしょうか。そのためには別の共通鍵Bが必要になります。","さらに鍵Bを鍵Cで保護しようとしても、最初に双方がどうやってその鍵を共有するかという問題が残ります。","事前に安全な共通鍵がない場合は、最初の秘密を量子攻撃に耐える方法で確立する必要があります。これがPQCの重要な役割です。"],["そこで、最初の鍵確立をX25519とML-KEM-768のハイブリッド方式などに更新することを考えます。","外部のHTTPS通信では、耐量子方式を組み込んだTLSで鍵を確立し、データ自体は引き続きAESなどで暗号化します。","しかし、東京と大阪のサーバー間のTLSやVPNについても、利用している暗号方式を調べる必要があります。","バックアップ先への通信や、バックアップの鍵管理についても忘れてはいけません。","企業内の暗号資産を発見し、リスクを評価し、優先順位を決めて移行し、それぞれの経路を検証する必要があります。","ウェブサイト一つを保護しただけでは、企業全体が安全になるわけではありません。認証、電子署名、端末、鍵管理も含めて考えることが重要です。"]];
+ // Constant-speed compositor animation; no per-frame layout reads or DOM changes.
+ const CAPTION_SPEED=108; // CSS pixels per second at a 20px Japanese font
+ let captionPage=-1,captionStep=-1,captionAnimation=null,offset=0,lift=0,drag=null,captionTarget=0;
+ const transform=x=>'translate3d('+(-x)+'px,0,0)';
+ function freezeCaption(){
+  if(captionAnimation){
+   const timing=captionAnimation.effect.getComputedTiming();
+   const t=timing.progress;
+   if(t!==null)offset=captionAnimation.pqcFrom+(captionAnimation.pqcTo-captionAnimation.pqcFrom)*t;
+   track.style.transform=transform(offset);captionAnimation.cancel();captionAnimation=null;
   }
-  captionFrame=requestAnimationFrame(tick);
+ }
+ function clearCaption(){freezeCaption();track.replaceChildren();track.style.paddingLeft='0px';offset=0;captionTarget=0;track.style.transform=transform(0);live.textContent='';}
+ function limitLift(){lift=Math.max(-slide.getBoundingClientRect().height,Math.min(0,lift));stage.style.setProperty('--caption-lift',lift+'px');}
+ function moveCaption(target){
+  freezeCaption();captionTarget=Math.max(offset,target);
+  const distance=captionTarget-offset;
+  if(distance<.5||reduced.matches||typeof track.animate!=='function'){
+   offset=captionTarget;track.style.transform=transform(offset);return;
+  }
+  const speed=CAPTION_SPEED*Math.max(.75,parseFloat(getComputedStyle(band).fontSize)/20);
+  const anim=track.animate([{transform:transform(offset)},{transform:transform(captionTarget)}],{duration:distance/speed*1000,easing:'linear',fill:'forwards'});
+  anim.pqcFrom=offset;anim.pqcTo=captionTarget;captionAnimation=anim;
+  anim.onfinish=()=>{if(captionAnimation!==anim)return;offset=anim.pqcTo;track.style.transform=transform(offset);captionAnimation=null;anim.cancel();};
+ }
+ function syncCaption(p,n){
+  const visible=p>=0&&p<japanese.length;
+  stage.classList.toggle('caption-active',visible);band.hidden=!visible;
+  if(!visible||n===0){clearCaption();captionPage=-1;captionStep=-1;return;}
+  if(p===captionPage&&n===captionStep)return;
+  const forward=(p===captionPage&&n===captionStep+1)||(p===captionPage+1&&n===1&&captionStep===japanese[captionPage]?.length);
+  if(!forward)clearCaption();
+  captionPage=p;captionStep=n;limitLift();
+  const words=japanese[p][n-1];if(!words)return;
+  freezeCaption();
+  if(!track.childElementCount){track.style.paddingLeft=Math.round(Math.min(band.clientWidth*.13,120))+'px';}
+  else{const sep=document.createElement('i');sep.className='pqc3-separator';sep.setAttribute('aria-hidden','true');track.append(sep);}
+  const item=document.createElement('span');item.className='pqc3-sentence';item.textContent=words;track.append(item);live.textContent=words;
+  const left=item.offsetLeft,right=left+item.offsetWidth,W=band.clientWidth,pad=12;
+  moveCaption(Math.max(left-pad,right-W+pad));
  }
  band.addEventListener('pointerdown',e=>{if(e.button!==0)return;drag={id:e.pointerId,y:e.clientY,start:lift};band.setPointerCapture(e.pointerId);e.preventDefault();});
  band.addEventListener('pointermove',e=>{if(drag&&e.pointerId===drag.id){lift=drag.start+e.clientY-drag.y;limitLift();}});
@@ -296,7 +307,7 @@ section[data-page="22"] .rd-call .rd-jp{font-size:1.1cqw}
  function setPage(p,start=1){page=Math.max(0,Math.min(sections.length,p));agenda.hidden=page!==0;title.hidden=page!==0;sections.forEach((s,i)=>s.hidden=i!==page-1);jump.value=String(page);pageNumber.textContent=String(page+1).padStart(2,'0')+' / '+String(sections.length+1).padStart(2,'0');show(start);}
  function stop(){if(timer!==null){clearInterval(timer);timer=null;}auto.textContent='Auto preview';auto.setAttribute('aria-pressed','false');}
  function advance(delta){stop();if(delta>0&&count===total()){if(page<sections.length)setPage(page+1,1);}else if(delta<0&&count<=1&&page>0){setPage(page-1,999);}else show(count+delta);}
- function startAuto(){if(timer!==null){stop();return;}show(0);auto.textContent='Pause preview';auto.setAttribute('aria-pressed','true');show(1);timer=setInterval(()=>{if(count===total()){stop();return;}show(count+1);},page===0?9000:2200);}
+ function startAuto(){if(timer!==null){stop();return;}show(0);auto.textContent='Pause preview';auto.setAttribute('aria-pressed','true');show(1);timer=setInterval(()=>{if(count===total()){stop();return;}show(count+1);},page<japanese.length?11000:2200);}
  prev.addEventListener('click',()=>advance(-1));next.addEventListener('click',()=>advance(1));replay.addEventListener('click',()=>{stop();show(0);});auto.addEventListener('click',startAuto);
  jump.addEventListener('change',()=>{stop();setPage(Number(jump.value));});
  document.getElementById('full').addEventListener('click',()=>{if(document.fullscreenElement)document.exitFullscreen?.();else stage.requestFullscreen?.();});
